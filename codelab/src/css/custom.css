@@ -1,0 +1,51 @@
+/**
+ * LLM Council Codelab theme
+ */
+
+:root {
+  --ifm-color-primary: #2e5cb8;
+  --ifm-color-primary-dark: #2953a6;
+  --ifm-color-primary-darker: #274f9d;
+  --ifm-color-primary-darkest: #204181;
+  --ifm-color-primary-light: #3669ca;
+  --ifm-color-primary-lighter: #426fcd;
+  --ifm-color-primary-lightest: #6488d6;
+  --ifm-code-font-size: 92%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #7aa2f7;
+  --ifm-color-primary-dark: #5a8af5;
+  --ifm-color-primary-darker: #4b7ef4;
+  --ifm-color-primary-darkest: #1d5ff0;
+  --ifm-color-primary-light: #9ababf9;
+  --ifm-color-primary-lighter: #aac4fa;
+  --ifm-color-primary-lightest: #d7e2fc;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Make file-path callouts pop */
+.file-path {
+  display: inline-block;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.85em;
+  background: var(--ifm-color-emphasis-200);
+  padding: 0.1em 0.5em;
+  border-radius: 4px;
+  margin-right: 0.5em;
+}
+
+/* Checkpoint admonition styling */
+.checkpoint {
+  border-left: 4px solid var(--ifm-color-success);
+  background: var(--ifm-color-success-contrast-background);
+  padding: 1em 1.25em;
+  border-radius: 4px;
+  margin: 1.5em 0;
+}
+
+/* Tighter table cells in the uncomment guides */
+table td, table th {
+  padding: 0.5em 0.75em;
+}

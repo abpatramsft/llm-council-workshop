@@ -9,12 +9,12 @@ const config = {
 
   // Set the production url of your site here
   url: 'https://abpatramsft.github.io',
-  baseUrl: '/llm-council-codelabs/',
+  baseUrl: '/llm-council-workshop/',
 
   // GitHub pages deployment config
   organizationName: 'abpatramsft', // GitHub org/user
-  projectName: 'llm-council-codelabs', // repo name
-  deploymentBranch: 'gh-pages',
+  projectName: 'llm-council-workshop', // repo name
+  deploymentBranch: 'main',
   trailingSlash: false,
 
   onBrokenLinks: 'warn',
